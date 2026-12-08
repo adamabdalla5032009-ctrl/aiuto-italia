@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>مساعدك في إيطاليا · Il tuo aiuto in Italia</title>
+<meta name="description" content="مساعد بالعربي للي عايشين في إيطاليا: ترجمة صور وأوراق ودوا، رسائل بالإيطالي، أسئلة عن الإقامة والجنسية، CV. Assistente in arabo e italiano.">
+<meta property="og:title" content="مساعدك في إيطاليا · Il tuo aiuto in Italia">
+<meta property="og:description" content="ترجم أي ورقة أو دوا بالصورة، اكتب رسائل بالإيطالي، اسأل عن الإقامة والجنسية، واعمل CV.">
+<meta property="og:image" content="https://adamabdalla5032009-ctrl.github.io/aiuto-italia/og.jpg">
+<meta name="theme-color" content="#0f7b5f">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤝</text></svg>">
+<style>
+:root{--g:#0f7b5f;--g2:#0b5e48;--bg:#f4f6f8;--card:#fff;--ink:#16202a;--mut:#5b6773;--line:#dfe4ea;--wa:#1faa53;--pp:#0070ba;--warn:#fff6dd}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{font-size:18px}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Arabic","Noto Naskh Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;padding-top:64px;padding-bottom:30px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.top{position:fixed;inset:0 0 auto 0;height:58px;background:var(--g);color:#fff;display:flex;align-items:center;gap:10px;padding:0 12px;z-index:50;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.top .brand{font-weight:800;font-size:1.02rem;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:none;border:0;color:#fff;text-align:start;padding:0}
+.langBtn{background:#fff;color:var(--g2);border:0;border-radius:999px;padding:8px 14px;font-weight:800;font-size:.95rem;box-shadow:0 1px 3px rgba(0,0,0,.2);white-space:nowrap}
+.wrap{max-width:560px;margin:0 auto;padding:12px 14px}
+.hidden{display:none!important}
+/* language screen */
+#langScreen{position:fixed;inset:0;background:linear-gradient(170deg,#0f7b5f,#0b5e48);color:#fff;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}
+#langScreen .logo{font-size:4rem;line-height:1}
+#langScreen h1{margin:.3em 0 .1em;font-size:1.5rem}
+#langScreen p{margin:0 0 1.4em;opacity:.9}
+.bigLang{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;max-width:340px;margin:8px 0;padding:22px;border:0;border-radius:18px;background:#fff;color:var(--ink);font-size:1.45rem;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.bigLang .fl{font-size:2rem}
+/* home */
+h2.hello{font-size:1.3rem;margin:.4em 0 .6em}
+.feat{display:flex;align-items:center;gap:14px;width:100%;text-align:start;background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px 14px;margin:0 0 10px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.feat:active{transform:scale(.99);border-color:var(--g)}
+.feat .ic{font-size:2.1rem;width:56px;height:56px;border-radius:14px;background:#e7f4ef;display:flex;align-items:center;justify-content:center;flex:none}
+.feat b{display:block;font-size:1.08rem}
+.feat span{display:block;color:var(--mut);font-size:.88rem;line-height:1.35}
+.feat .arr{margin-inline-start:auto;color:#9aa6b2;font-size:1.4rem}
+.status{background:var(--card);border-radius:16px;padding:12px 14px;margin:6px 0 12px;border:1px solid var(--line);font-size:.95rem}
+.status .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:13px 16px;font-weight:800;font-size:1rem;text-decoration:none;color:#fff;background:var(--g);min-height:50px}
+.btn.full{width:100%}
+.btn.wa{background:var(--wa)}
+.btn.pp{background:var(--pp)}
+.btn.light{background:#e9eef3;color:var(--ink)}
+.btn.out{background:#fff;color:var(--g2);border:2px solid var(--g)}
+.btn:disabled{opacity:.6}
+.note{font-size:.82rem;color:var(--mut);margin:14px 4px;line-height:1.5}
+.foot{text-align:center;font-size:.85rem;color:var(--mut);margin:18px 0}
+.foot a{color:var(--g2);font-weight:700}
+/* feature screen */
+.back{background:none;border:0;color:var(--g2);font-weight:800;padding:6px 0;font-size:1rem}
+.fh{display:flex;align-items:center;gap:12px;margin:6px 0 4px}
+.fh .ic{font-size:2.2rem}
+.fh h2{margin:0;font-size:1.25rem;line-height:1.3}
+.intro{color:var(--mut);margin:4px 0 12px;font-size:.95rem}
+.inbox{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:10px;margin-bottom:10px}
+.inbox textarea{width:100%;border:0;outline:0;resize:vertical;min-height:96px;font-size:1.05rem;background:transparent}
+.inrow{display:flex;gap:8px;align-items:center}
+.mic{flex:none;width:54px;height:54px;border-radius:50%;border:0;background:#e7f4ef;font-size:1.5rem}
+.mic.on{background:#ffdddd;animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.chips button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-size:.88rem;text-align:start}
+.chipsLbl{font-size:.85rem;color:var(--mut);margin:6px 2px 0}
+.photoBtns{display:grid;gap:10px;margin-bottom:12px}
+.photoBtns .btn{min-height:64px;font-size:1.1rem}
+.thumb{max-width:100%;max-height:220px;border-radius:12px;display:block;margin:0 auto 10px}
+.answer{background:var(--card);border:2px solid #cfe7de;border-radius:18px;padding:14px;margin:12px 0;font-size:1.02rem;overflow-wrap:anywhere}
+.answer.me{background:#e7f4ef;border-color:#e7f4ef;font-size:.95rem;color:var(--g2)}
+.answer ul{margin:.3em 0;padding-inline-start:1.2em}
+.answer p{margin:.4em 0}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.acts .btn{min-height:44px;padding:9px 12px;font-size:.92rem}
+.bigIt{font-size:1.45rem;font-weight:800;line-height:1.4;direction:ltr;text-align:left;background:#fffbe8;border-radius:12px;padding:12px;margin:6px 0}
+.pron{font-size:1.05rem;color:var(--g2);margin:6px 0}
+.lbl{font-size:.82rem;color:var(--mut);font-weight:700;margin-top:8px}
+.loading{display:flex;align-items:center;gap:10px;padding:16px;color:var(--mut)}
+.spin{width:24px;height:24px;border:3px solid #cfe7de;border-top-color:var(--g);border-radius:50%;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.err{background:#fff1f0;border:1px solid #ffc9c4;border-radius:14px;padding:12px;margin:10px 0}
+.info{background:var(--warn);border-radius:14px;padding:12px 14px;margin:10px 0;font-size:.95rem}
+.info ul{margin:.3em 0;padding-inline-start:1.2em}
+.oath{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:14px;margin:10px 0}
+.oath .parts{display:flex;flex-wrap:wrap;gap:8px;direction:ltr;margin:8px 0}
+.oath .parts button{border:1px solid var(--line);background:#f7f9fb;border-radius:10px;padding:8px 10px;font-size:1rem}
+/* cv form */
+.fld{display:block;margin:0 0 12px}
+.fld span{display:block;font-weight:700;font-size:.95rem;margin-bottom:4px}
+.fld small{font-weight:400;color:var(--mut)}
+.fld input,.fld select,.fld textarea{width:100%;padding:12px;border:2px solid var(--line);border-radius:12px;background:#fff;font-size:1.02rem}
+.fld textarea{min-height:90px}
+.cvprev{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;direction:ltr;text-align:left;font-size:.9rem;line-height:1.45}
+.cvprev h3{margin:0;font-size:1.25rem}
+.cvprev h4{margin:12px 0 4px;color:var(--g2);font-size:.95rem;border-bottom:1px solid var(--line)}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(10,20,30,.55);z-index:80;display:flex;align-items:flex-end;justify-content:center}
+.modal .box{background:#fff;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:18px 16px 26px}
+.modal h3{margin:0 0 6px;font-size:1.25rem}
+.price{font-size:1.6rem;font-weight:900;color:var(--g2)}
+.steps{margin:10px 0 14px;padding:0;list-style:none}
+.steps li{display:flex;gap:10px;align-items:flex-start;margin:8px 0}
+.steps .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.modal .btn{margin:6px 0}
+.codeIn{width:100%;font-size:1.8rem;letter-spacing:.15em;text-align:center;padding:12px;border:2px solid var(--line);border-radius:14px;direction:ltr}
+.close{float:inline-end;background:#eef1f4;border:0;border-radius:50%;width:38px;height:38px;font-size:1.1rem}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#16202a;color:#fff;padding:10px 16px;border-radius:12px;z-index:120;font-size:.95rem}
+</style>
+</head>
+<body>
+<div id="langScreen" class="hidden">
+  <div class="logo">🤝</div>
+  <h1>مساعدك في إيطاليا</h1>
+  <p>Il tuo aiuto in Italia</p>
+  <p style="font-weight:700">اختار اللغة · Scegli la lingua</p>
+  <button class="bigLang" data-pick="ar"><span class="fl">🇪🇬</span> عربي</button>
+  <button class="bigLang" data-pick="it"><span class="fl">🇮🇹</span> Italiano</button>
+</div>
+
+<header class="top">
+  <button class="brand" id="brand" type="button"></button>
+  <button class="langBtn" id="langBtn" type="button"></button>
+</header>
+
+<main class="wrap" id="view"></main>
+<div id="modalRoot"></div>
+
+<script>
+const CONFIG={api:"https://aiuto-italia.adampriv04.workers.dev",whatsapp:"393801707367",paypal:"https://paypal.me/AdamAbdalla7/4.99EUR",prezzo:"4,99"};
+"use strict";
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LS={get:(k,d)=>{try{const v=localStorage.getItem("ai_"+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set:(k,v)=>{try{localStorage.setItem("ai_"+k,JSON.stringify(v));}catch(e){}},del:k=>{try{localStorage.removeItem("ai_"+k);}catch(e){}}};
+let device=LS.get("device",""); if(!device){device=Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,"0")).join("");LS.set("device",device);}
+
+/* ================= texts ================= */
+const T={
+ar:{brand:"🤝 مساعدك في إيطاليا",other:"🇮🇹 Italiano",hello:"أهلاً بيك 👋 محتاج مساعدة في إيه؟",
+ back:"→ رجوع",send:"ابعت ✅",think:"ثانية واحدة… بفكّر 🤔",listen:"🔊 اسمع",stop:"⏹ وقّف",copy:"📋 انسخ",copied:"اتنسخ ✅",share:"واتساب",
+ follow:"عايز تسأل حاجة تانية عن نفس الموضوع؟ اكتبها هنا",talk:"🎤",talking:"اتكلم دلوقتي…",examples:"أمثلة (دوس على واحد):",
+ trial:n=>`🎁 عندك ${n===1?"سؤال واحد":n===2?"سؤالين":n+" أسئلة"} مجانًا للتجربة`,trial0:"🎁 جرّب مجانًا: أول 3 أسئلة ببلاش",active:d=>`✅ اشتراكك شغال لحد ${d}`,
+ subscribe:`⭐ اشترك (${"٤٫٩٩"} يورو في الشهر)`,haveCode:"🔑 عندي كود",
+ warn:"⚠️ المساعد بيستخدم ذكاء اصطناعي وممكن يغلط. في الحاجات المهمة (دوا، ورق رسمي) اتأكد من الصيدلي أو الباتروناتو (مجاني).",
+ privacy:"🔒 الصور والأسئلة مش بتتحفظ عندنا ومش بتتستخدم لتدريب الذكاء الاصطناعي.",
+ help:"محتاج مساعدة؟",helpLink:"كلمنا على واتساب",
+ payT:"اشترك في مساعدك في إيطاليا",payP:"٤٫٩٩ يورو في الشهر",payD:"استخدمه كل يوم: صوّر أي ورقة أو دوا، اكتب رسائل بالإيطالي، اسأل عن الإقامة والجنسية، واعمل CV.",
+ payS:["ادفع بـ PayPal، أو قولنا على واتساب لو عايز تحوّل فلوس (bonifico).","ابعتلنا صورة الدفع على واتساب.","هنبعتلك كود من 9 أرقام. اكتبه هنا في التطبيق وخلاص ✅"],
+ payWa:"💬 اشترك عن طريق واتساب",payPp:"ادفع بـ PayPal",waMsg:"السلام عليكم، عايز أشترك في «مساعدك في إيطاليا» (4,99 يورو في الشهر).",
+ noFree:"خلصت الأسئلة المجانية 🙏 اشترك عشان تكمّل.",expired:"اشتراكك خلص 🙏 جدّده عشان تكمّل.",limit:"وصلت لأقصى عدد أسئلة النهارده. ارجع بكرة إن شاء الله 🙏",
+ busy:"في ضغط كبير دلوقتي 🙏 جرّب تاني كمان شوية.",net:"في مشكلة في النت. اتأكد إن النت شغال وجرّب تاني.",badImg:"مش قادر أفتح الصورة دي. جرّب صورة تانية.",
+ codeT:"اكتب الكود",codeD:"الكود 9 أرقام، هتلاقيه في رسالة الواتساب.",codeBtn:"فعّل الكود ✅",codeBad:"الكود ده مش صح. اتأكد من الأرقام.",codeOk:d=>`تمام ✅ اشتراكك شغال لحد ${d}`,codeExp:"الكود ده خلص. اطلب كود جديد على واتساب.",
+ camera:"📷 صوّر دلوقتي",gallery:"🖼️ اختار صورة من الموبايل",photoQ:"عايز تسأل حاجة معينة عن الصورة؟ (مش لازم)",
+ sayIt:"قولها كده بالإيطالي:",pron:"بتتنطق كده:",meaning:"معناها:",showIt:"🔍 كبّر الكلام عشان توريه للشخص",listenIt:"🔊 اسمعها بالإيطالي",slow:"🐢 ببطء",
+ msgIt:"الرسالة بالإيطالي (جاهزة تبعتها):",msgBack:"معناها بالعربي:",copyIt:"📋 انسخ الرسالة",
+ cvMake:"اعمل الـ CV ✅",cvDl:"⬇️ نزّل الـ CV (PDF)",cvEdit:"✏️ عدّل البيانات",cvReady:"الـ CV بتاعك جاهز بالإيطالي 👇",
+ oathT:"🎤 اتعلم القسم (Giuramento)",oathD:"ده الكلام اللي بتقوله يوم حلف اليمين في البلدية. دوس على كل جزء تسمعه لوحده.",oathAll:"🔊 اسمع القسم كله",
+ oathPron:"جورو دي إسّيري فيديلي ألّا ريبّوبليكا، إي دي أوسّيرفاري لا كوستيتوتسيوني إي لي ليدجي ديلّو ستاتو.",oathMean:"أقسم إني أكون مخلص للجمهورية، وإني أحترم الدستور وقوانين الدولة.",
+ citInfo:`<b>📌 الشروط الأساسية للجنسية عن طريق الإقامة:</b><ul><li>١٠ سنين إقامة قانونية في إيطاليا (ومسجّل في البلدية)</li><li>دخل ثابت وكفاية في آخر السنين</li><li>شهادة لغة إيطالي مستوى B1</li><li>مفيش مشاكل مع القانون</li><li>التقديم أونلاين بالـ SPID على موقع وزارة الداخلية</li></ul><small>القوانين بتتغير: اتأكد دايمًا من الباتروناتو (مجاني) أو موقع وزارة الداخلية.</small>`,
+ qAbout:"عندك سؤال؟ اسأل هنا 👇"},
+it:{brand:"🤝 Il tuo aiuto in Italia",other:"🇪🇬 عربي",hello:"Ciao 👋 Come posso aiutarti?",
+ back:"← Indietro",send:"Invia ✅",think:"Un attimo… sto pensando 🤔",listen:"🔊 Ascolta",stop:"⏹ Stop",copy:"📋 Copia",copied:"Copiato ✅",share:"WhatsApp",
+ follow:"Vuoi chiedere altro sullo stesso argomento? Scrivi qui",talk:"🎤",talking:"Parla ora…",examples:"Esempi (tocca uno):",
+ trial:n=>`🎁 Hai ancora ${n===1?"1 domanda gratis":n+" domande gratis"} di prova`,trial0:"🎁 Prova gratis: le prime 3 domande sono gratis",active:d=>`✅ Abbonamento attivo fino al ${d}`,
+ subscribe:"⭐ Abbonati (4,99€ al mese)",haveCode:"🔑 Ho un codice",
+ warn:"⚠️ L'assistente usa l'intelligenza artificiale e può sbagliare. Per le cose importanti (medicine, documenti ufficiali) verifica con il farmacista o il Patronato (gratis).",
+ privacy:"🔒 Foto e domande non vengono salvate e non sono usate per addestrare l'intelligenza artificiale.",
+ help:"Serve aiuto?",helpLink:"Scrivici su WhatsApp",
+ payT:"Abbonati a Il tuo aiuto in Italia",payP:"4,99€ al mese",payD:"Usalo ogni giorno: fotografa fogli e medicine, scrivi messaggi in italiano, fai domande su permesso e cittadinanza, crea il CV.",
+ payS:["Paga con PayPal, oppure scrivici su WhatsApp se vuoi fare un bonifico.","Mandaci su WhatsApp la foto del pagamento.","Ti mandiamo un codice di 9 numeri. Scrivilo qui nell'app ed è fatto ✅"],
+ payWa:"💬 Abbonati tramite WhatsApp",payPp:"Paga con PayPal",waMsg:"Ciao, vorrei abbonarmi a «Il tuo aiuto in Italia» (4,99€ al mese).",
+ noFree:"Hai finito le domande gratis 🙏 Abbonati per continuare.",expired:"Il tuo abbonamento è scaduto 🙏 Rinnovalo per continuare.",limit:"Hai raggiunto il numero massimo di domande per oggi. Riprova domani 🙏",
+ busy:"In questo momento c'è troppo traffico 🙏 Riprova tra poco.",net:"Problema di connessione. Controlla internet e riprova.",badImg:"Non riesco ad aprire questa foto. Prova con un'altra.",
+ codeT:"Scrivi il codice",codeD:"Il codice ha 9 numeri: lo trovi nel messaggio WhatsApp.",codeBtn:"Attiva il codice ✅",codeBad:"Codice non valido. Controlla i numeri.",codeOk:d=>`Fatto ✅ Abbonamento attivo fino al ${d}`,codeExp:"Questo codice è scaduto. Chiedine uno nuovo su WhatsApp.",
+ camera:"📷 Scatta una foto",gallery:"🖼️ Scegli una foto dal telefono",photoQ:"Vuoi chiedere qualcosa di preciso sulla foto? (facoltativo)",
+ sayIt:"Dillo così in italiano:",pron:"Si pronuncia:",meaning:"Significa:",showIt:"🔍 Ingrandisci per mostrarlo",listenIt:"🔊 Ascolta in italiano",slow:"🐢 Lento",
+ msgIt:"Il messaggio in italiano (pronto da mandare):",msgBack:"",copyIt:"📋 Copia il messaggio",
+ cvMake:"Crea il CV ✅",cvDl:"⬇️ Scarica il CV (PDF)",cvEdit:"✏️ Modifica i dati",cvReady:"Il tuo CV in italiano è pronto 👇",
+ oathT:"🎤 Impara il giuramento",oathD:"Sono le parole che si dicono il giorno del giuramento in Comune. Tocca ogni parte per ascoltarla da sola.",oathAll:"🔊 Ascolta tutto il giuramento",
+ oathPron:"",oathMean:"",
+ citInfo:`<b>📌 Requisiti principali per la cittadinanza per residenza:</b><ul><li>10 anni di residenza legale in Italia (iscritto in Comune)</li><li>Reddito stabile e sufficiente negli ultimi anni</li><li>Certificato di lingua italiana livello B1</li><li>Nessun problema con la giustizia</li><li>Domanda online con SPID sul sito del Ministero dell'Interno</li></ul><small>Le regole cambiano: verifica sempre al Patronato (gratis) o sul sito del Ministero dell'Interno.</small>`,
+ qAbout:"Hai una domanda? Scrivila qui 👇"}
+};
+const FEATS=[
+ {id:"photo",ic:"📷",task:"photo",
+  ar:{t:"صوّر ورقة أو علبة دوا",s:"وأنا أشرحهالك بالعربي ببساطة",i:"صوّر جواب المدرسة، ورقة من البلدية أو البوستة، علبة دوا، أو أي منتج… وأنا أقولك فيها إيه ولازم تعمل إيه."},
+  it:{t:"Fotografa un foglio o una medicina",s:"Te lo spiego con parole semplici",i:"Fotografa un avviso della scuola, una lettera del Comune o delle Poste, una medicina o un prodotto: ti dico cosa c'è scritto e cosa devi fare."}},
+ {id:"say",ic:"🗣️",task:"say",
+  ar:{t:"قول جملة بالإيطالي",s:"اكتب أو اتكلم بالعربي، وأنا أقولها بالإيطالي بصوت",i:"في الصيدلية، عند الدكتور، في المدرسة أو في أي مكتب: قول اللي عايزه بالعربي، وأنا أكتبهولك بالإيطالي وأقوله بصوت.",p:"مثال: ابني عنده سخونية وكحة من امبارح",
+   c:["ابني عنده سخونية وكحة من امبارح","عايز أحجز ميعاد مع الدكتور","مش فاهم، ممكن تتكلم ببطء؟","بكام ده؟ ممكن خصم؟","عايز أقدّم على شغل هنا"]},
+  it:{t:"Dillo in italiano",s:"Scrivi o parla, e te lo dico in italiano a voce",i:"In farmacia, dal medico, a scuola o in un ufficio: scrivi cosa vuoi dire (anche in arabo) e te lo do in italiano, da leggere o far ascoltare.",p:"Esempio: mio figlio ha febbre e tosse da ieri",
+   c:["Mio figlio ha febbre e tosse da ieri","Vorrei prenotare una visita dal medico","Non capisco, può parlare piano?","Quanto costa? Si può fare uno sconto?"]}},
+ {id:"message",ic:"✉️",task:"message",
+  ar:{t:"اكتب رسالة بالإيطالي",s:"للمدرسة، الدكتور، الشغل أو صاحب البيت",i:"اكتب بالعربي عايز تقول إيه، وأنا أكتبلك رسالة بالإيطالي مظبوطة ومحترمة، جاهزة تبعتها على واتساب.",p:"مثال: ابني يوسف مش هيروح المدرسة بكرة عشان تعبان",
+   c:["ابني مش هيروح المدرسة بكرة عشان تعبان","عايز أعرف ميعاد مقابلة المدرسين","المية مقطوعة في الشقة من يومين","محتاج إجازة يوم الجمعة","عايز ألغي ميعاد الدكتور"]},
+  it:{t:"Scrivi un messaggio in italiano",s:"Per scuola, medico, lavoro o padrone di casa",i:"Scrivi cosa vuoi dire e ti preparo un messaggio in italiano corretto e gentile, pronto da mandare su WhatsApp.",p:"Esempio: mio figlio Youssef domani non viene a scuola perché sta male",
+   c:["Mio figlio domani non viene a scuola perché sta male","Vorrei sapere quando c'è il colloquio con gli insegnanti","Nell'appartamento manca l'acqua da due giorni","Mi serve un giorno di permesso venerdì"]}},
+ {id:"ask",ic:"❓",task:"ask",
+  ar:{t:"اسأل عن الإقامة والورق والحقوق",s:"البرمسو، الشغل، البيت، الصحة، المدارس",i:"اسأل أي سؤال عن حياتك في إيطاليا وأنا أجاوبك خطوة بخطوة وأقولك تروح فين.",p:"اكتب سؤالك هنا…",
+   c:["إزاي أجدد البرمسو دي سوجورنو؟","عايز أجيب مراتي وولادي إيطاليا","إزاي أعرف إن مرتبي (busta paga) صح؟","إزاي أطلع التيسيرا سانيتاريا وأختار دكتور؟","إيه هو الـ Assegno Unico للأطفال؟"]},
+  it:{t:"Domande su permesso, documenti e diritti",s:"Permesso di soggiorno, lavoro, casa, salute, scuola",i:"Fai qualsiasi domanda sulla vita in Italia: ti rispondo passo per passo e ti dico dove andare.",p:"Scrivi qui la tua domanda…",
+   c:["Come rinnovo il permesso di soggiorno?","Come faccio il ricongiungimento familiare?","Come controllo se la busta paga è giusta?","Come faccio la tessera sanitaria e scelgo il medico?","Cos'è l'Assegno Unico per i figli?"]}},
+ {id:"cv",ic:"📄",task:"cv",
+  ar:{t:"اعمل CV بالإيطالي",s:"تكتب بالعربي، وأنا أطلّعهولك بالإيطالي PDF",i:"جاوب على الأسئلة دي بالعربي (أو اتكلم بالمايك)، وأنا أعملك CV بالإيطالي جاهز تبعته للشغل."},
+  it:{t:"Crea il CV in italiano",s:"Scrivi anche in arabo, esce in italiano in PDF",i:"Rispondi a queste domande (anche in arabo) e ti preparo un CV in italiano pronto da mandare."}},
+ {id:"citizen",ic:"🇮🇹",task:"citizen",
+  ar:{t:"الجنسية الإيطالية والقسم",s:"الشروط والورق، واتعلّم القسم بالصوت",i:"",p:"مثال: إزاي أقدّم على امتحان B1؟",
+   c:["إيه الورق المطلوب للجنسية؟","إزاي أقدّم على امتحان اللغة B1؟","الطلب بياخد قد إيه؟","ولادي ياخدوا الجنسية معايا؟"]},
+  it:{t:"Cittadinanza italiana e giuramento",s:"Requisiti, documenti e il giuramento con l'audio",i:"",p:"Esempio: come faccio l'esame B1?",
+   c:["Quali documenti servono per la cittadinanza?","Come faccio l'esame di lingua B1?","Quanto tempo ci vuole?","I miei figli prendono la cittadinanza con me?"]}},
+ {id:"uni",ic:"🎓",task:"uni",
+  ar:{t:"التقديم على الجامعة",s:"الشروط والورق لأي جامعة في إيطاليا",i:"قولّي الجامعة والتخصص اللي عايزه، وأنا أقولك الشروط والورق والخطوات.",p:"مثال: عايز أدرس هندسة في Politecnico di Milano بشهادة ثانوية مصرية",
+   c:["إزاي أعادل شهادة الثانوية المصرية؟","في منح (borsa di studio) للطلبة؟","مصاريف الجامعة كام؟","عايز أدرس تمريض، أعمل إيه؟"]},
+  it:{t:"Iscrizione all'università",s:"Requisiti e documenti per ogni università",i:"Dimmi l'università e il corso che ti interessano: ti spiego requisiti, documenti e passaggi.",p:"Esempio: voglio studiare ingegneria al Politecnico di Milano con un diploma egiziano",
+   c:["Come faccio riconoscere un diploma straniero?","Ci sono borse di studio?","Quanto costano le tasse universitarie?","Voglio studiare infermieristica, cosa devo fare?"]}}
+];
+const OATH_IT="Giuro di essere fedele alla Repubblica e di osservare la Costituzione e le leggi dello Stato.";
+const OATH_PARTS=["Giuro","di essere fedele alla Repubblica","e di osservare la Costituzione","e le leggi dello Stato."];
+const CV_JOBS={ar:["مطعم / كاميريري","بيتزايولو","مطبخ / شيف","مخزن (magazzino)","تنظيف","بناء / نقاشة","سواق","رعاية مسنين (badante)","مصنع","محل / كاشير"],
+ it:["Cameriere","Pizzaiolo","Aiuto cuoco","Magazziniere","Addetto pulizie","Muratore / imbianchino","Autista","Badante","Operaio","Commesso / cassiere"]};
+
+/* ================= state ================= */
+let L=LS.get("lang",""), cur=null, history=[], busy=false, lastCv=null;
+const t=k=>T[L||"ar"][k];
+const F=f=>f[L||"ar"];
+const fmtDate=ms=>new Date(ms).toLocaleDateString(L==="it"?"it-IT":"ar-EG",{day:"numeric",month:"long",year:"numeric"});
+const code=()=>LS.get("code","");
+const until=()=>+LS.get("until",0);
+const active=()=>code()&&until()>Date.now();
+const waLink=txt=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+function toast(m){const d=document.createElement("div");d.className="toast";d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),2200);}
+
+/* ================= language ================= */
+function setLang(l){L=l;LS.set("lang",l);const h=document.documentElement;h.lang=l;h.dir=l==="ar"?"rtl":"ltr";
+  $("#brand").textContent=t("brand");$("#langBtn").textContent=t("other");$("#langScreen").classList.add("hidden");
+  stopSpeak();if(cur)openFeat(cur.id,true);else home();}
+$$("[data-pick]").forEach(b=>b.onclick=()=>setLang(b.dataset.pick));
+$("#langBtn").onclick=()=>setLang(L==="ar"?"it":"ar");
+$("#brand").onclick=()=>{cur=null;home();};
+
+/* ================= home ================= */
+function statusHtml(){
+  if(active()) return `<div class="status">${esc(t("active")(fmtDate(until())))}</div>`;
+  const left=LS.get("left",null);
+  const line=code()&&until()<=Date.now()?t("expired"):(left===null?t("trial0"):(left>0?t("trial")(left):t("noFree")));
+  return `<div class="status">${esc(line)}<div class="row"><button class="btn" data-act="pay">${esc(t("subscribe"))}</button><button class="btn out" data-act="code">${esc(t("haveCode"))}</button></div></div>`;
+}
+function home(){
+  cur=null;history=[];window.scrollTo(0,0);
+  $("#view").innerHTML=`<h2 class="hello">${esc(t("hello"))}</h2>`+
+   FEATS.map(f=>`<button class="feat" data-feat="${f.id}"><span class="ic">${f.ic}</span><span><b>${esc(F(f).t)}</b><span>${esc(F(f).s)}</span></span><span class="arr">${L==="ar"?"‹":"›"}</span></button>`).join("")+
+   statusHtml()+footHtml();
+  bindCommon();
+  $$("[data-feat]").forEach(b=>b.onclick=()=>openFeat(b.dataset.feat));
+}
+function footHtml(){return `<p class="note">${esc(t("warn"))}<br>${esc(t("privacy"))}</p><p class="foot">${esc(t("help"))} <a href="${waLink(L==="it"?"Ciao, ho bisogno di aiuto con l'app «Il tuo aiuto in Italia».":"السلام عليكم، محتاج مساعدة في تطبيق «مساعدك في إيطاليا».")}" target="_blank" rel="noopener">${esc(t("helpLink"))}</a></p>`;}
+function bindCommon(){$$("[data-act=pay]").forEach(b=>b.onclick=openPay);$$("[data-act=code]").forEach(b=>b.onclick=openCode);}
+
+/* ================= feature screens ================= */
+function openFeat(id,keep){
+  const f=FEATS.find(x=>x.id===id); if(!f) return; cur=f; if(!keep){history=[];lastCv=null;} window.scrollTo(0,0);
+  const x=F(f);
+  let body="";
+  if(f.id==="photo"){
+    body=`<div class="photoBtns"><button class="btn" id="camBtn">${esc(t("camera"))}</button><button class="btn out" id="galBtn">${esc(t("gallery"))}</button></div>
+    <input type="file" id="camIn" accept="image/*" capture="environment" class="hidden"><input type="file" id="galIn" accept="image/*" class="hidden">
+    <div class="inbox"><textarea id="q" placeholder="${esc(t("photoQ"))}" rows="2" style="min-height:56px"></textarea></div>`;
+  } else if(f.id==="cv"){
+    body=cvForm();
+  } else {
+    if(f.id==="citizen") body+=`<div class="info">${t("citInfo")}</div>${oathHtml()}<p class="lbl" style="font-size:.95rem">${esc(t("qAbout"))}</p>`;
+    body+=inputHtml(x.p)+`<button class="btn full" id="sendBtn">${esc(t("send"))}</button>`;
+    if(x.c&&x.c.length) body+=`<p class="chipsLbl">${esc(t("examples"))}</p><div class="chips">${x.c.map(c=>`<button data-chip>${esc(c)}</button>`).join("")}</div>`;
+  }
+  $("#view").innerHTML=`<button class="back" id="backBtn">${esc(t("back"))}</button>
+   <div class="fh"><span class="ic">${f.ic}</span><h2>${esc(x.t)}</h2></div>${x.i?`<p class="intro">${esc(x.i)}</p>`:""}
+   ${body}<div id="out"></div>${statusHtml()}${footHtml()}`;
+  $("#backBtn").onclick=()=>{stopSpeak();home();};
+  bindCommon(); bindMic();
+  $$("[data-chip]").forEach(b=>b.onclick=()=>{$("#q").value=b.textContent;$("#q").focus();});
+  if($("#sendBtn")) $("#sendBtn").onclick=()=>ask($("#q").value);
+  if(f.id==="photo"){ $("#camBtn").onclick=()=>$("#camIn").click(); $("#galBtn").onclick=()=>$("#galIn").click();
+    ["#camIn","#galIn"].forEach(s=>$(s).onchange=e=>{const file=e.target.files[0];e.target.value="";if(file) sendPhoto(file);}); }
+  if(f.id==="citizen") bindOath();
+  if(f.id==="cv") bindCv();
+}
+function inputHtml(ph){
+  return `<div class="inbox"><div class="inrow"><textarea id="q" placeholder="${esc(ph||"")}"></textarea>${micBtn()}</div></div>`;
+}
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const micBtn=()=>SR?`<button class="mic" type="button" data-mic title="mic">🎤</button>`:"";
+let rec=null;
+function bindMic(){
+  $$("[data-mic]").forEach(b=>b.onclick=()=>{
+    const ta=b.closest(".inbox,.fld").querySelector("textarea");
+    if(rec){try{rec.stop();}catch(e){} return;}
+    rec=new SR(); rec.lang=L==="it"?"it-IT":"ar-EG"; rec.interimResults=true; rec.continuous=false;
+    const base=ta.value?ta.value.trim()+" ":""; b.classList.add("on"); ta.placeholder=t("talking");
+    rec.onresult=e=>{let s="";for(const r of e.results) s+=r[0].transcript; ta.value=base+s;};
+    rec.onend=rec.onerror=()=>{b.classList.remove("on");rec=null;};
+    try{rec.start();}catch(e){b.classList.remove("on");rec=null;}
+  });
+}
+
+/* ================= talking to the server ================= */
+async function api(payload){
+  const body=Object.assign({lang:L||"ar",device},payload); if(code()) body.code=code();
+  let r;
+  try{ r=await fetch(CONFIG.api,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)}); }
+  catch(e){ return {error:"net"}; }
+  try{ return await r.json(); }catch(e){ return {error:"busy"}; }
+}
+function handleErr(res){
+  const out=$("#out"); const map={pay:"noFree",expired:"expired",limit:"limit",busy:"busy",ai_error:"busy",net:"net",no_image:"badImg",bad_request:"busy",origin:"busy"};
+  if(res.error==="bad_code"){LS.del("code");LS.del("until");}
+  if(res.error==="pay") LS.set("left",0); refreshStatus();
+  out.insertAdjacentHTML("beforeend",`<div class="err">${esc(t(map[res.error]||"busy"))}${["pay","expired","bad_code"].includes(res.error)?`<div class="acts"><button class="btn" data-act="pay">${esc(t("subscribe"))}</button><button class="btn out" data-act="code">${esc(t("haveCode"))}</button></div>`:""}</div>`);
+  bindCommon(); if(["pay","expired"].includes(res.error)) openPay();
+}
+function loading(on){
+  const out=$("#out"); const old=$("#loadBox"); if(old) old.remove();
+  if(on){ out.insertAdjacentHTML("beforeend",`<div class="loading" id="loadBox"><div class="spin"></div>${esc(t("think"))}</div>`); $("#loadBox").scrollIntoView({behavior:"smooth",block:"center"}); }
+  $$("#sendBtn,#camBtn,#galBtn,#followBtn,#cvBtn").forEach(b=>b.disabled=on);
+}
+function afterOk(res){ if(res.until){LS.set("until",res.until);} if(typeof res.left==="number") LS.set("left",res.left); refreshStatus(); }
+function refreshStatus(){ const s=$("#view .status"); if(s){ s.outerHTML=statusHtml(); bindCommon(); } }
+
+async function ask(text){
+  text=String(text||"").trim(); if(!text||busy) return; busy=true;
+  const out=$("#out"); out.insertAdjacentHTML("beforeend",`<div class="answer me" dir="auto">${esc(text)}</div>`); loading(true);
+  const res=await api({task:cur.task,text,history}); loading(false); busy=false;
+  if(!res.ok){handleErr(res);return;}
+  afterOk(res); history.push({role:"user",content:text},{role:"assistant",content:res.text});
+  if(cur.task==="say") showSay(res.text); else if(cur.task==="message") showMsg(res.text); else showAnswer(res.text);
+  const q=$("#q"); if(q) q.value="";
+  addFollow();
+}
+async function sendPhoto(file){
+  if(busy) return; busy=true; const out=$("#out"); out.innerHTML="";
+  let data; try{ data=await shrink(file); }catch(e){ busy=false; handleErr({error:"no_image"}); return; }
+  out.insertAdjacentHTML("beforeend",`<img class="thumb" src="${data}" alt="">`); loading(true);
+  const q=($("#q").value||"").trim();
+  const res=await api({task:"photo",image:data,text:q}); loading(false); busy=false;
+  if(!res.ok){handleErr(res);return;}
+  afterOk(res); history=[{role:"user",content:q||(L==="it"?"Spiegami questa foto.":"اشرحلي الصورة دي.")},{role:"assistant",content:res.text}];
+  showAnswer(res.text); addFollow();
+}
+function shrink(file){return new Promise((res,rej)=>{const img=new Image();const u=URL.createObjectURL(file);
+  img.onload=()=>{const M=1400;let w=img.naturalWidth,h=img.naturalHeight;const k=Math.min(1,M/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);
+    const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(img,0,0,w,h);URL.revokeObjectURL(u);res(c.toDataURL("image/jpeg",0.82));};
+  img.onerror=()=>{URL.revokeObjectURL(u);rej();}; img.src=u;});}
+function addFollow(){
+  const old=$("#followBox"); if(old) old.remove();
+  if(cur.task==="cv") return;
+  $("#out").insertAdjacentHTML("beforeend",`<div id="followBox"><div class="inbox"><div class="inrow"><textarea id="fq" placeholder="${esc(t("follow"))}" rows="2" style="min-height:60px"></textarea>${micBtn()}</div></div><button class="btn full" id="followBtn">${esc(t("send"))}</button></div>`);
+  bindMic(); $("#followBtn").onclick=()=>{const v=$("#fq").value; if(cur.task==="photo"){ask(v);} else ask(v);};
+}
+
+/* ================= showing answers ================= */
+function md(s){
+  const lines=esc(String(s).replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/\[([^\]]+)\]/g,"$1")).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").split(/\n/); let h="",inL=false;
+  for(let ln of lines){ const m=ln.match(/^\s*(?:[•\-\*]|\d+[\.\)])\s+(.*)/);
+    if(m){ if(!inL){h+="<ul>";inL=true;} h+=`<li>${m[1]}</li>`; }
+    else { if(inL){h+="</ul>";inL=false;} if(ln.trim()) h+=`<p>${ln.replace(/^#+\s*/,"")}</p>`; } }
+  return h+(inL?"</ul>":"");
+}
+function plain(s){return String(s).replace(/\[([^\]]+)\]\([^)]*\)/g,"$1").replace(/\[([^\]]+)\]/g,"$1").replace(/\*\*/g,"").replace(/^#+\s*/gm,"");}
+function actsHtml(id){return `<div class="acts"><button class="btn light" data-speak="${id}">${esc(t("listen"))}</button><button class="btn light" data-copy="${id}">${esc(t("copy"))}</button><a class="btn wa" data-wa="${id}" target="_blank" rel="noopener">${esc(t("share"))}</a></div>`;}
+let ansN=0; const ANS={};
+function showAnswer(text){
+  const id="a"+(++ansN); ANS[id]={text:plain(text),lang:L==="it"?"it-IT":"ar-EG"};
+  $("#out").insertAdjacentHTML("beforeend",`<div class="answer" dir="auto">${md(text)}${actsHtml(id)}</div>`); bindActs(id);
+  $("#out").lastElementChild.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function parseJson(s){ try{ const m=String(s).match(/\{[\s\S]*\}/); return m?JSON.parse(m[0]):null; }catch(e){ return null; } }
+function showSay(text){
+  const j=parseJson(text); if(!j||!j.it){showAnswer(text);return;}
+  const id="a"+(++ansN); ANS[id]={text:j.it,lang:"it-IT"};
+  $("#out").insertAdjacentHTML("beforeend",`<div class="answer"><div class="lbl">${esc(t("sayIt"))}</div><div class="bigIt" id="${id}big">${esc(j.it)}</div>
+   ${L==="ar"&&j.pron?`<div class="lbl">${esc(t("pron"))}</div><div class="pron">${esc(j.pron)}</div>`:""}
+   ${j.meaning&&L==="ar"?`<div class="lbl">${esc(t("meaning"))}</div><div dir="auto">${esc(j.meaning)}</div>`:""}
+   <div class="acts"><button class="btn" data-speak="${id}">${esc(t("listenIt"))}</button><button class="btn light" data-slow="${id}">${esc(t("slow"))}</button><button class="btn light" data-big="${id}">${esc(t("showIt"))}</button><button class="btn light" data-copy="${id}">${esc(t("copy"))}</button></div></div>`);
+  bindActs(id); $("#out").lastElementChild.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function showMsg(text){
+  const j=parseJson(text); if(!j||!j.it){showAnswer(text);return;}
+  const id="a"+(++ansN); ANS[id]={text:j.it,lang:"it-IT"};
+  $("#out").insertAdjacentHTML("beforeend",`<div class="answer"><div class="lbl">${esc(t("msgIt"))}</div><div class="bigIt" style="font-size:1.05rem;font-weight:600;white-space:pre-wrap">${esc(j.it)}</div>
+   ${L==="ar"&&j.back?`<div class="lbl">${esc(t("msgBack"))}</div><div dir="auto" style="white-space:pre-wrap">${esc(j.back)}</div>`:""}
+   <div class="acts"><button class="btn" data-copy="${id}">${esc(t("copyIt"))}</button><a class="btn wa" data-wa="${id}" target="_blank" rel="noopener">${esc(t("share"))}</a><button class="btn light" data-speak="${id}">${esc(t("listen"))}</button></div></div>`);
+  bindActs(id); $("#out").lastElementChild.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function bindActs(id){
+  const a=ANS[id];
+  $$(`[data-speak="${id}"]`).forEach(b=>b.onclick=()=>toggleSpeak(b,a.text,a.lang,1));
+  $$(`[data-slow="${id}"]`).forEach(b=>b.onclick=()=>toggleSpeak(b,a.text,a.lang,0.7));
+  $$(`[data-copy="${id}"]`).forEach(b=>b.onclick=()=>copy(a.text));
+  $$(`[data-wa="${id}"]`).forEach(b=>b.href=`https://wa.me/?text=${encodeURIComponent(a.text)}`);
+  $$(`[data-big="${id}"]`).forEach(b=>b.onclick=()=>bigShow(a.text));
+}
+async function copy(s){ try{ await navigator.clipboard.writeText(s); }catch(e){ const ta=document.createElement("textarea");ta.value=s;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");}catch(_){} ta.remove(); } toast(t("copied")); }
+function bigShow(s){ modal(`<button class="close" data-x>✕</button><div style="clear:both;font-size:2rem;font-weight:800;line-height:1.35;direction:ltr;text-align:left;padding:10px 4px">${esc(s)}</div>`); }
+
+/* speech */
+let speakingBtn=null;
+function stopSpeak(){ try{speechSynthesis.cancel();}catch(e){} if(speakingBtn){speakingBtn.textContent=speakingBtn.dataset.lbl;speakingBtn=null;} }
+function toggleSpeak(btn,text,lang,rate){
+  if(!("speechSynthesis" in window)) return;
+  if(speakingBtn===btn){stopSpeak();return;} stopSpeak();
+  const u=new SpeechSynthesisUtterance(text); u.lang=lang; u.rate=rate||1;
+  const vs=speechSynthesis.getVoices(), v=vs.find(v=>v.lang&&v.lang.replace("_","-").toLowerCase().startsWith(lang.slice(0,2).toLowerCase())); if(v) u.voice=v;
+  btn.dataset.lbl=btn.textContent; btn.textContent=t("stop"); speakingBtn=btn;
+  u.onend=u.onerror=()=>{ if(speakingBtn===btn) stopSpeak(); };
+  speechSynthesis.speak(u);
+}
+if("speechSynthesis" in window){ try{speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{};}catch(e){} }
+
+/* ================= citizenship oath ================= */
+function oathHtml(){
+  return `<div class="oath"><b>${esc(t("oathT"))}</b><p class="intro" style="margin:4px 0">${esc(t("oathD"))}</p>
+   <div class="bigIt" style="font-size:1.2rem">${esc(OATH_IT)}</div>
+   ${L==="ar"?`<div class="lbl">${esc(t("pron"))}</div><div class="pron">${esc(t("oathPron"))}</div><div class="lbl">${esc(t("meaning"))}</div><div>${esc(t("oathMean"))}</div>`:""}
+   <div class="parts">${OATH_PARTS.map((p,i)=>`<button data-part="${i}">🔊 ${esc(p)}</button>`).join("")}</div>
+   <div class="acts"><button class="btn" id="oathAll">${esc(t("oathAll"))}</button><button class="btn light" id="oathSlow">${esc(t("slow"))}</button></div></div>`;
+}
+function bindOath(){
+  $("#oathAll").onclick=e=>toggleSpeak(e.currentTarget,OATH_IT,"it-IT",0.95);
+  $("#oathSlow").onclick=e=>toggleSpeak(e.currentTarget,OATH_IT,"it-IT",0.65);
+  $$("[data-part]").forEach(b=>b.onclick=()=>toggleSpeak(b,OATH_PARTS[+b.dataset.part],"it-IT",0.75));
+}
+
+/* ================= CV ================= */
+const CVL={ar:{name:"اسمك بالحروف الإنجليزي زي الباسبور",phone:"رقم التليفون",email:"الإيميل",city:"ساكن في أنهي مدينة؟",birth:"سنة الميلاد",job:"بتدوّر على شغل في إيه؟",exp:"اشتغلت فين قبل كده وعملت إيه؟",expH:"اكتب أو اتكلم بالعربي. مثال: اشتغلت ٣ سنين في مطعم في ميلانو كاميريري، وسنتين في مخزن",study:"درست إيه؟",studyH:"مثال: دبلوم صنايع في مصر",it:"الإيطالي بتاعك عامل إزاي؟",en:"بتتكلم إنجليزي؟",lic:"معاك رخصة سواقة؟",opt:"(مش لازم)",
+  itO:["قليل","متوسط","كويس","كويس جدًا"],enO:["لا","قليل","كويس"],licO:["لا","أيوه رخصة B","أيوه وعندي عربية"]},
+ it:{name:"Nome e cognome (come sul passaporto)",phone:"Telefono",email:"Email",city:"In che città abiti?",birth:"Anno di nascita",job:"Che lavoro cerchi?",exp:"Dove hai lavorato e cosa facevi?",expH:"Esempio: 3 anni cameriere in un ristorante a Milano, 2 anni in un magazzino",study:"Cosa hai studiato?",studyH:"Esempio: diploma tecnico in Egitto",it:"Come parli l'italiano?",en:"Parli inglese?",lic:"Hai la patente?",opt:"(facoltativo)",
+  itO:["Poco","Abbastanza","Bene","Molto bene"],enO:["No","Poco","Bene"],licO:["No","Sì, patente B","Sì, e ho l'auto"]}};
+function cvForm(){
+  const c=CVL[L||"ar"], d=LS.get("cv",{});
+  const inp=(k,lbl,type,opt)=>`<label class="fld"><span>${esc(lbl)} ${opt?`<small>${esc(c.opt)}</small>`:""}</span><input id="cv_${k}" type="${type||"text"}" value="${esc(d[k]||"")}" ${k==="name"||k==="email"?'dir="ltr"':""}></label>`;
+  const sel=(k,lbl,opts)=>`<label class="fld"><span>${esc(lbl)}</span><select id="cv_${k}">${opts.map((o,i)=>`<option value="${i}" ${String(d[k])===String(i)?"selected":""}>${esc(o)}</option>`).join("")}</select></label>`;
+  const area=(k,lbl,h)=>`<label class="fld"><span>${esc(lbl)}</span><div class="inbox" style="margin:0;padding:6px"><div class="inrow"><textarea id="cv_${k}" placeholder="${esc(h)}">${esc(d[k]||"")}</textarea>${micBtn()}</div></div></label>`;
+  return inp("name",c.name)+inp("phone",c.phone,"tel")+inp("email",c.email,"email",1)+inp("city",c.city)+inp("birth",c.birth,"number",1)+
+   `<label class="fld"><span>${esc(c.job)}</span><input id="cv_job" value="${esc(d.job||"")}"></label><div class="chips">${CV_JOBS[L||"ar"].map(j=>`<button data-job>${esc(j)}</button>`).join("")}</div>`+
+   area("exp",c.exp,c.expH)+area("study",c.study,c.studyH)+sel("it",c.it,c.itO)+sel("en",c.en,c.enO)+sel("lic",c.lic,c.licO)+
+   `<button class="btn full" id="cvBtn">${esc(t("cvMake"))}</button>`;
+}
+function bindCv(){
+  $$("[data-job]").forEach(b=>b.onclick=()=>{$("#cv_job").value=b.textContent;saveCvForm();});
+  $$("[id^=cv_]").forEach(el=>el.addEventListener("input",saveCvForm));
+  $("#cvBtn").onclick=makeCv;
+}
+function cvData(){const d={};["name","phone","email","city","birth","job","exp","study","it","en","lic"].forEach(k=>{const el=$("#cv_"+k);if(el) d[k]=el.value.trim();});return d;}
+function saveCvForm(){LS.set("cv",cvData());}
+async function makeCv(){
+  if(busy) return; const d=cvData(); saveCvForm(); const c=CVL[L||"ar"];
+  if(!d.name){$("#cv_name").focus();toast(c.name);return;}
+  if(!d.job&&!d.exp){$("#cv_job").focus();toast(c.job);return;}
+  const itLvl=["A2 (base)","B1 (intermedio)","B2 (buono)","C1 (avanzato)"][+d.it||0], enLvl=["",'A2 (base)',"B1 (buono)"][+d.en||0];
+  const lic=["","Patente B","Patente B, automunito"][+d.lic||0];
+  const text=`Nome: ${d.name}\nTelefono: ${d.phone}\nEmail: ${d.email}\nCittà: ${d.city}\nAnno di nascita: ${d.birth}\nLavoro cercato: ${d.job}\nEsperienze: ${d.exp}\nStudi: ${d.study}\nItaliano: ${itLvl}\nInglese: ${enLvl||"no"}\nPatente: ${lic||"no"}`;
+  busy=true; $("#out").innerHTML=""; loading(true);
+  const res=await api({task:"cv",text}); loading(false); busy=false;
+  if(!res.ok){handleErr(res);return;}
+  afterOk(res); const j=parseJson(res.text); if(!j){showAnswer(res.text);return;}
+  j.lingue=(Array.isArray(j.lingue)&&j.lingue.length)?j.lingue:["Arabo: madrelingua","Italiano: "+itLvl].concat(enLvl?["Inglese: "+enLvl]:[]);
+  if(lic&&!(j.competenze||[]).some(x=>/patente/i.test(x))) j.competenze=(j.competenze||[]).concat([lic]);
+  lastCv={d,j}; showCv();
+}
+function showCv(){
+  const {d,j}=lastCv; const li=a=>(a||[]).filter(Boolean);
+  const html=`<div class="answer"><b>${esc(t("cvReady"))}</b><div class="cvprev" style="margin-top:10px">
+   <h3>${esc(j.nome||d.name)}</h3><div>${esc(j.titolo||d.job)}</div><div style="color:#5b6773">${esc([d.phone,d.email,j.citta||d.city].filter(Boolean).join(" · "))}</div>
+   ${j.profilo?`<h4>Profilo</h4><div>${esc(j.profilo)}</div>`:""}
+   ${li(j.esperienze).length?`<h4>Esperienze di lavoro</h4>${li(j.esperienze).map(e=>`<div style="margin-bottom:6px"><b>${esc(e.ruolo)}</b>${e.azienda?" – "+esc(e.azienda):""} <span style="color:#5b6773">${esc(e.periodo||"")}</span><div>${esc(e.descrizione||"")}</div></div>`).join("")}`:""}
+   ${li(j.istruzione).length?`<h4>Istruzione</h4>${li(j.istruzione).map(e=>`<div><b>${esc(e.titolo)}</b>${e.scuola?" – "+esc(e.scuola):""} <span style="color:#5b6773">${esc(e.periodo||"")}</span></div>`).join("")}`:""}
+   ${li(j.competenze).length?`<h4>Competenze</h4><div>${esc(li(j.competenze).join(" · "))}</div>`:""}
+   <h4>Lingue</h4><div>${esc(li(j.lingue).join(" · "))}</div></div>
+   <div class="acts"><button class="btn" id="cvDl">${esc(t("cvDl"))}</button><button class="btn light" id="cvEd">${esc(t("cvEdit"))}</button></div></div>`;
+  $("#out").innerHTML=html; $("#cvDl").onclick=cvPdf; $("#cvEd").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+  $("#out").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function loadScript(src){return new Promise((res,rej)=>{const s=document.createElement("script");s.src=src;s.onload=res;s.onerror=rej;document.head.appendChild(s);});}
+let pdfP=null;
+const pdfLib=()=>pdfP||(pdfP=(async()=>{const B="https://cdnjs.cloudflare.com/ajax/libs/pdfmake/0.2.10/";await loadScript(B+"pdfmake.min.js");await loadScript(B+"vfs_fonts.min.js");})().catch(e=>{pdfP=null;throw e;}));
+async function cvPdf(){
+  const b=$("#cvDl"), old=b.textContent; b.disabled=true; b.textContent="…";
+  try{
+    await pdfLib(); const {d,j}=lastCv, G="#0f7b5f", li=a=>(a||[]).filter(Boolean);
+    const H=s=>({text:s.toUpperCase(),color:G,bold:true,fontSize:11,margin:[0,12,0,4]});
+    const line={canvas:[{type:"line",x1:0,y1:0,x2:515,y2:0,lineWidth:1,lineColor:"#cfe7de"}]};
+    const content=[{text:j.nome||d.name,fontSize:22,bold:true},{text:j.titolo||d.job||"",fontSize:13,color:G,margin:[0,2,0,4]},
+      {text:[d.phone,d.email,j.citta||d.city,d.birth?("Nato nel "+d.birth):""].filter(Boolean).join("  ·  "),fontSize:9.5,color:"#555"},line];
+    if(j.profilo) content.push(H("Profilo"),{text:j.profilo});
+    if(li(j.esperienze).length){content.push(H("Esperienze di lavoro"));li(j.esperienze).forEach(e=>content.push({text:[{text:(e.ruolo||"")+(e.azienda?" – "+e.azienda:""),bold:true},e.periodo?{text:"   "+e.periodo,color:"#666",fontSize:9.5}:""],margin:[0,4,0,0]},e.descrizione?{text:e.descrizione,margin:[0,1,0,0]}:""));}
+    if(li(j.istruzione).length){content.push(H("Istruzione"));li(j.istruzione).forEach(e=>content.push({text:[{text:(e.titolo||"")+(e.scuola?" – "+e.scuola:""),bold:true},e.periodo?{text:"   "+e.periodo,color:"#666",fontSize:9.5}:""],margin:[0,3,0,0]}));}
+    if(li(j.competenze).length) content.push(H("Competenze"),{ul:li(j.competenze)});
+    content.push(H("Lingue"),{ul:li(j.lingue)});
+    content.push({text:"Autorizzo il trattamento dei dati personali ai sensi del Reg. UE 2016/679 (GDPR).",fontSize:8,color:"#777",margin:[0,18,0,0]});
+    const nm=(j.nome||d.name||"CV").replace(/[^\w]+/g,"_");
+    pdfMake.createPdf({pageSize:"A4",pageMargins:[40,40,40,40],defaultStyle:{fontSize:10.5,lineHeight:1.25},content}).download(`CV_${nm}.pdf`);
+    b.textContent="✅"; setTimeout(()=>{b.textContent=old;b.disabled=false;},2500);
+  }catch(e){ b.textContent=old; b.disabled=false; toast(t("net")); }
+}
+
+/* ================= modals: pay + code ================= */
+function modal(html){ const r=$("#modalRoot"); r.innerHTML=`<div class="modal"><div class="box">${html}</div></div>`;
+  const m=r.firstElementChild; m.onclick=e=>{if(e.target===m||e.target.closest("[data-x]")) r.innerHTML="";}; return m; }
+function openPay(){
+  modal(`<button class="close" data-x>✕</button><h3>${esc(t("payT"))}</h3><div class="price">${esc(t("payP"))}</div><p style="margin:6px 0">${esc(t("payD"))}</p>
+   <ol class="steps">${t("payS").map((s,i)=>`<li><span class="n">${i+1}</span><span>${esc(s)}</span></li>`).join("")}</ol>
+   <a class="btn wa full" href="${waLink(t("waMsg"))}" target="_blank" rel="noopener">${esc(t("payWa"))}</a>
+   <a class="btn pp full" href="${CONFIG.paypal}" target="_blank" rel="noopener">${esc(t("payPp"))}</a>
+   <button class="btn out full" data-act="code">${esc(t("haveCode"))}</button>`);
+  bindCommon();
+}
+function openCode(){
+  modal(`<button class="close" data-x>✕</button><h3>${esc(t("codeT"))}</h3><p style="margin:4px 0 10px">${esc(t("codeD"))}</p>
+   <input class="codeIn" id="codeIn" inputmode="numeric" autocomplete="one-time-code" placeholder="123 456 789" maxlength="13">
+   <div id="codeMsg" style="margin:8px 0;min-height:1.4em"></div><button class="btn full" id="codeGo">${esc(t("codeBtn"))}</button>`);
+  const inp=$("#codeIn"); inp.focus();
+  inp.oninput=()=>{const d=inp.value.replace(/\D/g,"").slice(0,9);inp.value=d.replace(/(\d{3})(?=\d)/g,"$1 ");};
+  $("#codeGo").onclick=async()=>{
+    const d=inp.value.replace(/\D/g,""); const msg=$("#codeMsg");
+    if(d.length!==9){msg.textContent=t("codeBad");return;}
+    $("#codeGo").disabled=true; msg.textContent="…";
+    const r=await api({task:"check",code:d}); $("#codeGo").disabled=false;
+    if(r.ok){LS.set("code",d);LS.set("until",r.until);msg.textContent=t("codeOk")(fmtDate(r.until));setTimeout(()=>{$("#modalRoot").innerHTML="";if(cur)openFeat(cur.id,true);else home();},1400);}
+    else msg.textContent=r.error==="expired"?t("codeExp"):(r.error==="net"?t("net"):t("codeBad"));
+  };
+}
+
+/* ================= start ================= */
+(function init(){
+  const q=new URLSearchParams(location.search);
+  if(q.get("lang")==="ar"||q.get("lang")==="it") L=q.get("lang");
+  if(!L){ $("#langScreen").classList.remove("hidden"); L="ar"; $("#brand").textContent=t("brand"); $("#langBtn").textContent=t("other"); home(); L=""; return; }
+  setLang(L);
+})();
+
+</script>
+</body>
+</html>
